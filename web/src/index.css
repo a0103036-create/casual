@@ -1,0 +1,3 @@
+/* 기본 초기화만 둔다. 색과 배치는 App.css */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
